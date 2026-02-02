@@ -1,5 +1,4 @@
-@import "./theme.css";
-
+@import "theme.css";
 @keyframes float {
   0%,
   100% {
@@ -93,7 +92,7 @@
     color 0.3s ease;
 }
 
-Animated Background */ .animated-bg-elements {
+.animated-bg-elements {
   position: fixed;
   top: 0;
   left: 0;
