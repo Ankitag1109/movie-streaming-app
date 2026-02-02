@@ -1,0 +1,197 @@
+navbar.css .neu-nav-container {
+  padding: 0 24px !important;
+}
+
+.neu-toolbar {
+  padding: 16px 0 !important;
+  min-height: 80px !important;
+}
+
+.theme-toggle-btn {
+  transition: all 0.3s ease;
+}
+
+.theme-toggle-btn:hover {
+  transform: rotate(15deg);
+}
+
+.dark-mode-icon {
+  color: #ffeb3b !important;
+}
+
+.light-mode-icon {
+  color: #ff9800 !important;
+}
+
+.neu-logo-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-decoration: none;
+}
+
+.neu-logo-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+  transition: all 0.3s ease;
+}
+
+.neu-logo-icon:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.neu-logo-svg {
+  color: white;
+  font-size: 28px !important;
+}
+
+.neu-logo-text {
+  font-family: "Inter", sans-serif !important;
+  font-weight: 800 !important;
+  font-size: 28px !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-decoration: none !important;
+  position: relative;
+  line-height: 1.2 !important;
+}
+
+.neu-logo-subtitle {
+  display: block;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  color: #718096 !important;
+  margin-top: 2px !important;
+  letter-spacing: 0.5px;
+}
+
+.neu-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #8400fc;
+}
+
+.neu-user-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.neu-auth-buttons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.neu-login-button {
+  border-radius: 8px !important;
+  padding: 10px 24px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  transition: all 0.3s ease !important;
+}
+
+.neu-register-button {
+  border-radius: 8px !important;
+  padding: 10px 24px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  transition: all 0.3s ease !important;
+}
+
+.neu-admin-button {
+  border-radius: 8px !important;
+  padding: 8px 20px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  transition: all 0.3s ease !important;
+}
+
+.MuiMenu-paper {
+  border-radius: 12px !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1) !important;
+  backdrop-filter: blur(20px) !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+.MuiMenuItem-root {
+  padding: 12px 20px !important;
+  font-family: "Inter", sans-serif !important;
+  font-weight: 500 !important;
+  transition: all 0.2s ease !important;
+}
+
+.MuiMenuItem-root:hover {
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.1) 0%,
+    rgba(118, 75, 162, 0.1) 100%
+  ) !important;
+  color: #667eea !important;
+}
+
+.MuiBadge-badge {
+  font-size: 10px !important;
+  height: 18px;
+  min-width: 18px;
+}
+
+@media (max-width: 600px) {
+  .neu-nav-container {
+    padding: 0 16px !important;
+  }
+
+  .neu-toolbar {
+    padding: 12px 0 !important;
+    min-height: 64px !important;
+  }
+
+  .neu-logo-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .neu-logo-text {
+    font-size: 22px !important;
+  }
+
+  .neu-logo-subtitle {
+    font-size: 10px !important;
+  }
+
+  .neu-auth-buttons {
+    gap: 8px;
+  }
+
+  .neu-login-button,
+  .neu-register-button {
+    padding: 8px 16px !important;
+    font-size: 14px !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .neu-logo-text {
+    font-size: 20px !important;
+  }
+
+  .neu-logo-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .neu-logo-svg {
+    font-size: 24px !important;
+  }
+}

@@ -1,0 +1,526 @@
+@import "./theme.css";
+
+.settings-page {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    var(--bg-gradient-start) 0%,
+    var(--bg-gradient-end) 100%
+  );
+  padding: 2rem 0;
+  transition: background 0.3s ease;
+}
+
+.animated-bg-elements {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.bg-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    var(--bg-circle-color) 0%,
+    rgba(118, 75, 162, 0.1) 100%
+  );
+  transition: background 0.3s ease;
+}
+
+.bg-circle.circle-1 {
+  width: 300px;
+  height: 300px;
+  top: 10%;
+  right: 5%;
+  animation: float 20s infinite ease-in-out;
+}
+
+.bg-circle.circle-2 {
+  width: 200px;
+  height: 200px;
+  bottom: 15%;
+  left: 5%;
+  animation: float 25s infinite ease-in-out reverse;
+}
+
+.bg-circle.circle-3 {
+  width: 150px;
+  height: 150px;
+  top: 50%;
+  left: 10%;
+  animation: float 30s infinite ease-in-out;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(180deg);
+  }
+}
+
+.neu-main-content {
+  position: relative;
+  z-index: 1;
+}
+
+.neu-settings-header {
+  background: var(--card-bg) !important;
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  border-radius: 16px !important;
+  padding: 2rem !important;
+  margin-bottom: 2rem;
+  box-shadow:
+    0 8px 32px var(--shadow-color),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+  transition: all 0.3s ease;
+}
+
+.settings-header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.settings-title {
+  font-weight: 700 !important;
+  color: var(--text-primary) !important;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem !important;
+}
+
+.settings-title .title-icon {
+  color: var(--text-primary);
+}
+
+.settings-subtitle {
+  color: var(--text-secondary) !important;
+  font-size: 1rem !important;
+}
+
+/* SINGLE WIDE CARD LAYOUT */
+.neu-tabs-card {
+  background: var(--card-bg) !important;
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  border-radius: 16px !important;
+  padding: 2rem !important;
+  box-shadow:
+    0 8px 32px var(--shadow-color),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+  width: 100%;
+  max-width: 1487px;
+  margin: 0 auto;
+  min-height: 500px;
+  transition: all 0.3s ease;
+}
+
+/* CARD INTERIOR HORIZONTAL LAYOUT */
+.card-interior-layout {
+  display: flex;
+  gap: 3rem;
+  min-height: 400px;
+}
+
+/* LEFT SIDEBAR INSIDE CARD */
+.card-sidebar {
+  flex: 0 0 320px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--border-color);
+  padding-right: 2rem;
+}
+
+.profile-header-container {
+  text-align: center;
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.profile-avatar {
+  width: 80px !important;
+  height: 80px !important;
+  margin: 0 auto 1rem auto !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  font-size: 2rem !important;
+  font-weight: 600 !important;
+}
+
+.profile-name {
+  font-weight: 600 !important;
+  color: var(--text-primary) !important;
+  margin-bottom: 0.25rem !important;
+  font-size: 1.25rem !important;
+}
+
+.profile-email {
+  color: var(--text-secondary) !important;
+  margin-bottom: 0.5rem !important;
+  font-size: 0.875rem !important;
+}
+
+.member-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+/* TABS INSIDE CARD */
+.card-tabs-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-settings-tabs {
+  flex: 1;
+  margin-bottom: 1.5rem;
+}
+
+.card-settings-tab {
+  border-radius: 10px !important;
+  margin: 0.25rem 0 !important;
+  transition: all 0.2s ease !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+  min-height: 44px !important;
+  padding: 8px 12px !important;
+  font-weight: 500 !important;
+  color: var(--text-secondary) !important;
+}
+
+.card-settings-tab:hover {
+  background: rgba(102, 126, 234, 0.08) !important;
+  color: #667eea !important;
+}
+
+.card-settings-tab.Mui-selected {
+  background: rgba(102, 126, 234, 0.12) !important;
+  color: #667eea !important;
+  font-weight: 600 !important;
+}
+
+.card-settings-tab .MuiTab-iconWrapper {
+  margin-right: 12px;
+  font-size: 20px;
+}
+
+/* BUTTONS AT BOTTOM OF SIDEBAR */
+.card-tabs-footer {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.card-tabs-footer .MuiButton-root {
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 500;
+  text-transform: none !important;
+}
+
+/* RIGHT CONTENT AREA INSIDE CARD */
+.card-content-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  max-height: 400px;
+  padding-right: 1rem;
+}
+
+.card-section-title {
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  color: var(--text-primary) !important;
+  margin-bottom: 0.5rem !important;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.card-section-subtitle {
+  color: var(--text-secondary) !important;
+  font-size: 1rem !important;
+  margin-bottom: 2rem !important;
+}
+
+/* Form field styling INSIDE CARD */
+.card-content-area .MuiFormControl-root {
+  margin-bottom: 1.5rem !important;
+}
+
+.card-content-area .MuiTextField-root {
+  margin-bottom: 1.5rem !important;
+}
+
+.card-content-area .MuiInputLabel-root {
+  color: var(--text-primary) !important;
+  font-weight: 500 !important;
+  margin-bottom: 0.5rem !important;
+  display: block !important;
+}
+
+.card-content-area .MuiOutlinedInput-root {
+  border-radius: 10px !important;
+  background: var(--card-bg) !important;
+  transition: all 0.2s ease !important;
+}
+
+.card-content-area .MuiOutlinedInput-input {
+  padding: 12px 14px !important;
+  color: var(--text-primary) !important;
+}
+
+.card-content-area .MuiFormHelperText-root {
+  margin-left: 0 !important;
+  margin-top: 0.5rem !important;
+  color: var(--text-secondary) !important;
+  font-size: 0.875rem !important;
+}
+
+/* Switch styling INSIDE CARD */
+.card-content-area .MuiFormGroup-root {
+  margin-bottom: 1.5rem !important;
+}
+
+.card-content-area .MuiFormControlLabel-root {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  margin-bottom: 0.75rem !important;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--divider-color);
+}
+
+.card-content-area .MuiFormControlLabel-root:last-child {
+  border-bottom: none;
+  margin-bottom: 0 !important;
+}
+
+.card-content-area .MuiFormControlLabel-label {
+  font-weight: 500 !important;
+  color: var(--text-primary) !important;
+  flex-grow: 1;
+}
+
+.card-content-area .MuiSwitch-root {
+  margin-right: 0 !important;
+}
+
+.card-content-area .MuiSwitch-track {
+  background-color: var(--border-color) !important;
+}
+
+.card-content-area .MuiSwitch-switchBase.Mui-checked + .MuiSwitch-track {
+  background-color: #667eea !important;
+}
+
+/* Select styling INSIDE CARD */
+.card-content-area .MuiSelect-select {
+  padding: 12px 14px !important;
+  color: var(--text-primary) !important;
+}
+
+.card-content-area .MuiSelect-icon {
+  color: var(--text-secondary) !important;
+}
+
+/* Select dropdown items INSIDE CARD */
+.card-content-area .MuiMenuItem-root {
+  padding: 8px 16px !important;
+}
+
+/* Divider styling INSIDE CARD */
+.card-content-area .MuiDivider-root {
+  margin: 1.5rem 0 !important;
+  background-color: var(--divider-color) !important;
+}
+
+/* Typography styling INSIDE CARD */
+.card-content-area .MuiTypography-h6 {
+  font-weight: 600 !important;
+  color: var(--text-primary) !important;
+  margin-bottom: 1rem !important;
+  font-size: 1.125rem !important;
+}
+
+.card-content-area .MuiTypography-subtitle2 {
+  font-weight: 600 !important;
+  color: var(--text-secondary) !important;
+  margin-bottom: 0.5rem !important;
+}
+
+/* Grid spacing INSIDE CARD */
+.card-content-area .MuiGrid-container {
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+.card-content-area .MuiGrid-item {
+  padding: 8px !important;
+}
+
+/* Avatar upload section INSIDE CARD */
+.avatar-upload-section {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: rgba(102, 126, 234, 0.05);
+  border-radius: 10px;
+  border: 2px dashed rgba(102, 126, 234, 0.2);
+  transition: all 0.3s ease;
+}
+
+.avatar-upload-section .MuiTypography-subtitle2 {
+  margin-bottom: 0.75rem !important;
+  color: var(--text-primary) !important;
+}
+
+.avatar-upload-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.avatar-upload-container .MuiAvatar-root {
+  width: 80px !important;
+  height: 80px !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  font-size: 2rem !important;
+  font-weight: 600 !important;
+}
+
+.upload-button-container {
+  flex-grow: 1;
+}
+
+.upload-button-container .MuiButton-root {
+  border-radius: 10px;
+  padding: 8px 16px;
+  font-weight: 500;
+}
+
+.upload-button-container .MuiTypography-caption {
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--text-secondary) !important;
+  font-size: 0.75rem !important;
+}
+
+/* Snackbar styling */
+.MuiSnackbar-root {
+  position: fixed !important;
+  z-index: 1400 !important;
+}
+
+.MuiAlert-root {
+  border-radius: 10px !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1600px) {
+  .neu-tabs-card {
+    max-width: 95%;
+    padding: 1.5rem !important;
+  }
+}
+
+@media (max-width: 1200px) {
+  .card-interior-layout {
+    gap: 2rem;
+  }
+
+  .card-sidebar {
+    flex: 0 0 280px;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (max-width: 960px) {
+  .card-interior-layout {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .card-sidebar {
+    flex: 0 0 auto;
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+    padding-right: 0;
+    padding-bottom: 1.5rem;
+  }
+
+  .card-content-area {
+    max-height: none;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .settings-page {
+    padding: 1rem 0;
+  }
+
+  .neu-settings-header,
+  .neu-tabs-card {
+    padding: 1.5rem !important;
+  }
+
+  .card-interior-layout {
+    gap: 1.5rem;
+  }
+
+  .profile-avatar {
+    width: 60px !important;
+    height: 60px !important;
+    font-size: 1.5rem !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .settings-title {
+    font-size: 1.5rem !important;
+  }
+
+  .settings-subtitle {
+    font-size: 0.875rem !important;
+  }
+
+  .card-section-title {
+    font-size: 1.25rem !important;
+  }
+
+  .card-section-subtitle {
+    font-size: 0.875rem !important;
+  }
+
+  .avatar-upload-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .avatar-upload-container .MuiAvatar-root {
+    align-self: center;
+  }
+}
